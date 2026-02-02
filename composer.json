@@ -1,0 +1,29 @@
+{
+    "name": "svenkrefeld/symfony-kirby-bundle",
+    "description": "Integrates Kirby CMS into Symfony as a fallback router",
+    "type": "symfony-bundle",
+    "license": "MIT",
+    "keywords": ["symfony", "kirby", "cms", "bundle"],
+    "authors": [
+        {
+            "name": "Sven Krefeld",
+            "homepage": "https://svenkrefeld.de"
+        }
+    ],
+    "require": {
+        "php": ">=8.2",
+        "symfony/framework-bundle": "^7.4",
+        "getkirby/cms": "^5.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "SvenKrefeld\\SymfonyKirbyBundle\\": "src/"
+        }
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "getkirby/composer-installer": true
+        }
+    }
+}
