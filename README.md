@@ -4,8 +4,8 @@ Integrates Kirby CMS into Symfony as a fallback router. Symfony routes have prio
 
 ## Requirements
 
-- PHP 8.2+
-- Symfony 7.4+
+- PHP 8.2+ (Symfony 8 requires PHP 8.4+)
+- Symfony 7.4 or 8.x
 - Kirby CMS 5.2+
 
 ## Installation
